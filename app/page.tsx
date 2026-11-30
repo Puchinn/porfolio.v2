@@ -1,4 +1,3 @@
-import { About } from "@/components/sections/about";
 import { Contact } from "@/components/sections/contact";
 import { Faq } from "@/components/sections/faq";
 import { Hero } from "@/components/sections/hero";
@@ -60,7 +59,7 @@ export default function Home() {
       <Services />
       <Work />
       <Process />
-      <About />
+      {/* <About /> */}
       <Testimonials />
       <Faq />
       <Contact />

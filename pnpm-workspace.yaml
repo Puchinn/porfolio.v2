@@ -1,7 +1,9 @@
 minimumReleaseAgeExclude:
   - lucide-react@1.61.0
-
 allowBuilds:
-  "@tailwindcss/oxide": true
+  '@tailwindcss/oxide': true
   sharp: true
   unrs-resolver: true
+overrides:
+  '@types/react': 19.3.3
+  '@types/react-dom': 19.3.0

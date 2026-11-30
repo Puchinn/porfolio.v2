@@ -9,11 +9,11 @@ export function About() {
         <div className="lg:col-span-5">
           <div className="relative aspect-[4/5] overflow-hidden border border-ink/15 bg-paper-deep">
             <Image
-              src="/me.webp"
+              src="/me-v3.webp"
               alt="Retrato de Esteban Sayago"
               fill
               sizes="(min-width: 1024px) 40vw, 100vw"
-              className="object-cover"
+              className="object-cover w-full"
             />
           </div>
           <p className="mt-3 font-display text-[11px] text-muted">
