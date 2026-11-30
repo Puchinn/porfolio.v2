@@ -7,3 +7,4 @@ allowBuilds:
 overrides:
   '@types/react': 19.3.3
   '@types/react-dom': 19.3.0
+  minimatch@>=7.0.0 <11.0.1: ^11.0.1
